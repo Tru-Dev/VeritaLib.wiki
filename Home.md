@@ -16,4 +16,4 @@
   - Resource Loader
 
 # Miscellaneous
-- Configuration Reference
+- [[Configuration Reference|Configuration-Reference]]
