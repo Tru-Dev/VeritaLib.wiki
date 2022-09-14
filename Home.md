@@ -1,10 +1,8 @@
-# VeritaLib Documentation Home (under construction)
-
-## Guides
+# Guides
 - Getting Started
 - Configuring VeritaLib
 
-## API Reference
+# API Reference
 - Core
   - Classes
   - User Configuration
@@ -17,5 +15,5 @@
 - Resources
   - Resource Loader
 
-## Miscellaneous
+# Miscellaneous
 - Configuration Reference
