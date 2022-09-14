@@ -7,7 +7,7 @@
 ## API Reference
 - Core
   - Classes
-  - Configuration
+  - User Configuration
   - Input
   - Scenes/Stages
   - Tasks
@@ -16,3 +16,6 @@
   - Contexts
 - Resources
   - Resource Loader
+
+## Miscellaneous
+- Configuration Reference
